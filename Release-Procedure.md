@@ -57,6 +57,6 @@
     ```
 16. Push the new tag to the remote repository
     ```
-    new-linux-media-sys$ git push origin vX.Y.Z
+    linux-media-sys$ git push origin vX.Y.Z
     ```
 17. :tada:
